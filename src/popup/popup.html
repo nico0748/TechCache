@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>TechCache</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header class="tc-header">
+      <h1>TechCache</h1>
+    </header>
+
+    <section class="tc-save">
+      <div class="tc-current" id="current-page">
+        <span class="tc-title" id="current-title">読み込み中…</span>
+        <span class="tc-url" id="current-url"></span>
+      </div>
+      <textarea
+        id="note-input"
+        placeholder="メモ (任意, 500文字まで)"
+        maxlength="500"
+      ></textarea>
+      <button id="save-button" type="button">このページを保存</button>
+    </section>
+
+    <section class="tc-list">
+      <input
+        type="search"
+        id="search-input"
+        placeholder="タイトル / URL / メモを検索"
+      />
+      <ul id="entries"></ul>
+      <p id="empty-state" class="tc-empty" hidden>保存されたページはありません</p>
+    </section>
+
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
