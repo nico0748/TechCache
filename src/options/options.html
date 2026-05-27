@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <title>TechCache — オプション</title>
+    <link rel="stylesheet" href="options.css" />
+  </head>
+  <body>
+    <main>
+      <h1>TechCache オプション</h1>
+
+      <section>
+        <h2>データ管理</h2>
+        <p>キャッシュ済みエントリ数: <span id="entry-count">0</span></p>
+        <div class="row">
+          <button id="export-button" type="button">JSON でエクスポート</button>
+          <label class="file-label">
+            JSON をインポート
+            <input id="import-input" type="file" accept="application/json" hidden />
+          </label>
+          <button id="clear-button" type="button" class="danger">全削除</button>
+        </div>
+        <p id="status" class="status" aria-live="polite"></p>
+      </section>
+    </main>
+    <script type="module" src="options.js"></script>
+  </body>
+</html>
